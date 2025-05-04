@@ -1,6 +1,6 @@
 # 🚀 Detailed Setup Instructions
 
-### 1. Make Your Own Copy
+### 🧪 1. Make Your Own Copy
 
 - Click the green **"Use this template"** button at the top of this page.
 - Choose **"Create a new repository"**.
@@ -11,7 +11,7 @@
 
 ---
 
-### 2. Enable GitHub Pages
+### ⚙️ 2. Enable GitHub Pages
 
 - In your new repository, go to **Settings**.
 - Click **Pages**. (left menu)
@@ -23,20 +23,20 @@
 
 ---
 
-### 3. Setup Your News Sources
+### 🗂 3. Setup Your News Sources
 
-- Go to your newly published Github Pages page (`https://your-username.github.io/your-repository-name`)
-- Click Config in the top right hand corner of your main feed page
+- Go to your newly published GitHub Pages page (`https://your-username.github.io/your-repository-name`)
+- Click **Config** in the top right corner (`config.html`).
 - Use the simple web form to add or remove RSS feeds.
 - After making changes, **copy** the updated JSON text by clicking the copy JSON button
 - Then:
   - Go to your GitHub repository
-  - Click <>Code to get back to your file system
-  - Click `feeds.json` or the corresponding json file you were editing in your repository file listing
-  - Click the ✏️ **edit button**.
+  - Click <> **Code** to get back to your file system
+  - Click `feeds.json` or the corresponding JSON file you were editing
+  - Click the ✏️ **Edit** button
   - Delete all content in that file
-  - Paste your updated feeds.json
-  - Click `Commit changes...` green button.
+  - Paste your updated JSON
+  - Click the **Commit changes...** button
 
 📌 You can add more than one .json file to the feeds/ folder. Each will be included in the daily update.
 
@@ -44,7 +44,7 @@
    
 ---
 
-### 4. How Updates Work
+### 🔄 4. How Updates Work
 
 - Every day 8pm UTC GitHub Actions will automatically update your news feed.
 - You don't need to do anything — it refreshes itself!
@@ -52,7 +52,7 @@
 
 ---
 
-### 5. View Your Personal News Feed
+### 🌐 5. View Your Personal News Feed
 
 - Visit your GitHub Pages link (found in **Settings → Pages**).
 - Use the source filter, time filter and keyword filter to your liking.
