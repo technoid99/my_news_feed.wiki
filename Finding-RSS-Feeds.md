@@ -7,15 +7,22 @@ RSS feeds are often not obvious. Try the following:
 Use search queries like:
 * `site:example.com inurl:rss`
 * `site:example.com filetype:xml`
-* `feed: cybersecurity` (Bing, Yahoo, DuckDuckGo)
+* `feed: cybersecurity` (eg. [Bing](https://www.bing.com/search?q=feed%3A+%22technology), Yahoo, DuckDuckGo)
+* run a basic Google search for 'RSS news feeds'
+
+### Bing Search 
+
+
 
 ### Google News
 
-You can turn Google News search results into RSS by running your search query and then adding /rss after https://news.google.com in the URL. 
+You can turn Google News search results into RSS by running your news search query or clicking on a topic heading and then adding `/rss` after `https://news.google.com` in the URL. Then copy the URL to use as your RSS URL.
 
 I've created a handy bookmarklet for this purpose if you wish to do this often. See [Google-News-RSS-Bookmarklet](./Google-News-RSS-Bookmarklet) for an easy trick.
 
-### Other Tools - Some sites can help to make any webpage a RSS feed (apparently!)
+### Other Tools
+
+Some sites that can help to make any webpage a RSS feed (apparently!)
 
 - [RSSEverything](https://rsseverything.com)
 - [PolitePol](https://politepol.com)
