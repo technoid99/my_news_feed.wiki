@@ -7,7 +7,7 @@ RSS feeds are often not obvious. Try the following:
 Use search queries like:
 * `site:example.com inurl:rss`
 * `site:example.com filetype:xml`
-* `feed: cybersecurity` (eg. [Bing](https://www.bing.com/search?q=feed%3A+%22technology), Yahoo, DuckDuckGo)
+* `feed: cybersecurity` (eg. [Bing](https://www.bing.com/search?q=feed%3A%22technology), [DuckDuckGo](https://duckduckgo.com/?q=feed%3A+politics&ia=web))
 * run a basic Google search for 'RSS news feeds'
 
 ### Bing Search 
